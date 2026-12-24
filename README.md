@@ -82,6 +82,9 @@ Get-FileHash .\Agentaire-2.4.7-Setup.msi
 
 If the two values differ, do not run the file.
 
+VirusTotal results for the 2.4.7 installer: [0 of 61 scanners flagged it](https://www.virustotal.com/gui/file/f3105a9d94fd792c5a1217e6b64a17223ded3377e076730ae41538a4704b1ca2)
+on 24 December 2026.
+
 ## FAQ
 
 **Why does it need access to my PC?**
