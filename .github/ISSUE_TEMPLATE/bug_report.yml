@@ -1,0 +1,51 @@
+name: Report a problem
+description: Tell us about something that does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Please do not include passwords, private files or anything else you would not want others to see."
+  - type: input
+    id: version
+    attributes:
+      label: Agentaire version
+      description: You can find it under Settings > About.
+      placeholder: "2.4.8"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows version
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: dropdown
+    id: site
+    attributes:
+      label: AI site
+      description: Which site were you using when the problem occurred?
+      options:
+        - ChatGPT
+        - Gemini
+        - Copilot
+        - DeepSeek
+        - Le Chat
+        - Another site
+        - Not related to a site
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe what you did, what you expected and what happened instead. Screenshots are helpful.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Debug report (optional)
+      description: In the app, open the ⋯ menu at the top, choose "Copy debug report" and paste the result here. Please read it first and remove anything private.
