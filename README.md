@@ -43,7 +43,7 @@ Download `Agentaire-Setup.msi` from the [latest release](https://github.com/niha
 **Note:** the installer is not code-signed yet, so Windows SmartScreen shows an "unknown
 publisher" warning. Choose **More info**, then **Run anyway**.
 
-VirusTotal: [0 of 61 scanners flagged the 2.4.7 installer](https://www.virustotal.com/gui/file/f3105a9d94fd792c5a1217e6b64a17223ded3377e076730ae41538a4704b1ca2).
+VirusTotal: [0 of 60 scanners flagged the 2.4.8 installer](https://www.virustotal.com/gui/file/077c2e6590ea7fc78f890190a18f975fa2c1194270c77e2645efdde43c18852b).
 
 A portable `.zip` is also attached to each release if you prefer not to install.
 
