@@ -1,0 +1,46 @@
+PRIVACY
+
+Agentaire has no server and no account. It collects no statistics and
+sends nothing to its developer.
+
+What leaves your PC, and where it goes
+
+  To the AI service you are chatting with (OpenAI, Google and so on):
+  - The connecting instructions: your Windows user folder path, drives, the
+    allowed folders and which tools are available. If a chat has a project
+    folder, also the instruction files found in it.
+  - The results of commands: file contents, file names, command output and
+    system information.
+  The service's own privacy terms apply to all of it.
+
+  To the AI sites you open: what any browser sends when you visit a site.
+  The app shows them with Microsoft Edge WebView2. Its crash reports are not
+  sent to Microsoft.
+
+  For small pictures: the logo of each AI site is asked for from that site,
+  or from DuckDuckGo's icon service. Opening the About page asks GitHub for
+  the maker's profile picture, at most once a day. Nothing about you is added.
+
+  The optional browser extension works only on ChatGPT tabs where you switch
+  it on. It passes the AI's commands to Agentaire on this PC and the results back
+  to the page. It sends nothing anywhere else and keeps only which tabs are on.
+
+  For its licence status: now and then (at start-up and every few hours) the
+  app downloads one small, signed status file from the project's public host
+  (GitHub). This is a plain download of a public file; it carries nothing about
+  you or your PC. The last status is kept on your PC so the app still works
+  offline for a while.
+
+What stays on your PC
+
+  %LOCALAPPDATA%\Agentaire holds your settings, the activity history, the
+  list of chats (title and address, not their text), technical logs and the
+  browser data with your sign-ins. Passwords and keys that the app recognises
+  are masked in history and logs, but it cannot recognise every one.
+  Logs and history are deleted after 30 days; you can change this for the
+  history in Settings.
+
+You can delete the folder at any time while the app is closed.
+
+Questions: https://github.com/nihatxp/agentaire/issues (public: write nothing
+private there).
